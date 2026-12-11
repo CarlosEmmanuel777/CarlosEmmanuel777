@@ -68,12 +68,12 @@
 
 ## <b> Let's Connect..!</b><img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/handshake.gif" width ="80">
 
-<div align='left'>
-  <a href="emmanuelvillega10100101@gmail.com">
-    <img src="https://img.shields.io/badge/gmail-Carlos Emmanuel-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" />
+<div align="left">
+  <a href="mailto:emmanuelvillega10100101@gmail.com">
+    <img src="https://img.shields.io/badge/gmail-Carlos%20Emmanuel-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  
 </div>
 
 <br>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Divider" />
