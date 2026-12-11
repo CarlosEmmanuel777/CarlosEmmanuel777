@@ -10,12 +10,14 @@
 
 <picture> <img align="right" src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/Right_Side.gif" width = 250px></picture>
 
-- Soy un programador novato.
-- Me gustan los videojuegos.
-- Me gustan las peliculas.
-- Me gusta el anime.
-- Entusiasta de la programación y de la tecnología.
-- Me gusta la música de los videojuegos.
+- I am Mexican.
+- I know a little English.
+- I am a novice programmer.
+- I like videogames.
+- I like movies.
+- I like anime.
+- Programming and technology enthusiast.
+- I like video game music..
 
 <br>
 
@@ -25,7 +27,7 @@
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Skills</b>
 
-- **Lenguajes que estoy aprendiendo**:
+- **Programming languages ​​I am learning**:
     ![C](https://img.shields.io/badge/C%20-%232370ED.svg?style=for-the-badge&logo=c&logoColor=white)
     ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
     ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
